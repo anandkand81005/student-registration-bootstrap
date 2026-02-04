@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration</title>
+
+  
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    
+    <link rel="stylesheet" href="style.css">
+
+   
+    <style>
+        h1 {
+            color: rgb(144, 223, 40);
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+
+<header class="bg-primary text-white p-3">
+    <h1>Student Registration System</h1>
+</header>
+
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand" href="#">Home</a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="#form">Register</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#table">Students</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown">More</a>
+                    <ul class="dropdown-menu">
+                        <li>
+                            <a class="dropdown-item" href="https://google.com" target="_blank">Google</a>
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+
+<section id="form" class="container mt-5">
+    <h3>Registration Form</h3>
+
+    <form class="row g-3">
+        <div class="col-md-6">
+            <label>Name</label>
+            <input type="text" class="form-control">
+        </div>
+
+        <div class="col-md-6">
+            <label>Email</label>
+            <input type="email" class="form-control">
+        </div>
+
+        <div class="col-md-6">
+            <label>Department</label>
+            <select class="form-select">
+                <option>E&CE</option>
+                <option>Computer</option>
+            </select>
+        </div>
+
+        <div class="col-md-6">
+            <label>Gender</label><br>
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+        </div>
+
+        <div class="col-12">
+            <button type="submit" class="btn btn-success">Submit</button>
+        </div>
+    </form>
+</section>
+
+
+<section id="table" class="container mt-5">
+    <h3>Registered Students</h3>
+
+    <table class="table table-bordered">
+        <tr>
+            <th>Name</th>
+            <th>Department</th>
+        </tr>
+        <tr>
+            <td>Anand</td>
+            <td>E&CE</td>
+        </tr>
+    </table>
+
+    <h4>Courses Offered</h4>
+    <ul>
+        <li>Full Stack Development</li>
+        <li>AI & ML</li>
+    </ul>
+</section>
+
+<footer class="bg-dark text-white text-center p-3 mt-5">
+    <p>© 2026 E&CE Department</p>
+    <a href="about.html" class="text-white">About Us</a>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
